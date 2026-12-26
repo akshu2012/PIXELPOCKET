@@ -1,0 +1,11 @@
+﻿.DS_Store
+Thumbs.db
+*.log
+*.elf
+*.bin
+*.hex
+*.map
+build/
+.vscode/
+.env
+.env.*
